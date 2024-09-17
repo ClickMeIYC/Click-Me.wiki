@@ -14,9 +14,10 @@ R[Résolution niveau]
 D{Dernier niveau ?}
 M((Menu de fin))
 
-O --> P --> I & R 
+O ==> P --> I
+P ==> R 
 I --> P
-R --> D 
-D -->|Oui| M
+R ==> D 
+D ==>|Oui| M
 D -->|Non| P
 ```
