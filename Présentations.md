@@ -12,7 +12,7 @@
 
 ## Présentation du projet
 
-| Critères | Informations supplémentaires |
+| Critères | Informations supplémentaires | |
 | -------- | ---------------------------- |
 | Nom de l'application ou du projet | 
 | Concept général | Une courte présentation, l'objectif principale de l'application, une éventuelle description des problèmes résolus par l'application, son caractère innovant (valeur ajoutée) |
