@@ -1,5 +1,13 @@
 # Documents de conception
 
+## Questions de conception
+
+Questions : 
+- Quoi : Un jeu vidéo
+- Pourquoi : Pour du divertissement
+- Comment : Des énigmes
+- Où / Quand : Partout / Tout le temps, au quotidien
+
 ## Personas
 
 ### Persona 1
