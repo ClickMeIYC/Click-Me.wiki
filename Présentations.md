@@ -10,28 +10,17 @@
 | **Moyens de communication privilégiés** | Discord, Whatsapp + Réunions en présentiel |Discord, Whatsapp et présentiel | Messagerie instantanée (Discord, Whatsapp, Messenger...) + Réunions en présentiel |
 | **Caractéristique ou spécialité pour le travail en équipe** | J'ai occupé la présidence d'une asso pendant 1 an et continué sa gestion une année supplémentaire. J'ai réalisé plusieurs projets de groupe, que ce soit dans un cadre scolaire ou personnel, et j'aime beaucoup la dynamique de ces travaux. J'adore voir comment plusieurs idées se confrontent pour, par la suite, former un projet qui fusionne ces idées. Même si j'aime réaliser quelques projets de façon autonome, j'aime énormément travailler en équipe, notamment grâce à la communication nécessaire autour de tels projets qui est très enrichissante |Présidente d'une association dans mon ancienne école, j'ai fait de nombreux projets en équipe durant ma scolarité. Je suis aussi très créative et ai souvent des idées pour la suite d'un projet| J'ai quelques années de présidence d'asso dans les pattes, et 6 mois de projet. Je préfère le travail de groupe au travail d'autonomie, j'adore la planification, et la communication autour, d'un projet, encore plus que son application :) | 
 
-## Présentation du projet
+## Présentation du projet (concept)
 
 | Critères | Informations supplémentaires | |
 | -------- | ---------------------------- | ----- |
 | Nom de l'application ou du projet | 
 | Concept général | Une courte présentation, l'objectif principale de l'application, une éventuelle description des problèmes résolus par l'application, son caractère innovant (valeur ajoutée) |
 | Caractéristiques principales (fonctionnalités) | Liste des fonctionnalités clés de l'applicaiton (authentification, notifications, intégrations de services, utilisation de capteurs, etc.) |
-| Existant, concurrence, compétition | Quelles autres applications/concepts/techniques similaires existent déjà sur le marché ? Il faut en présenter au moins trois et ne pas se limiter nécessairement aux applications mobiles. |
-| Public cible | Qui sont les personnes utilisatrices visées ? Il faut présenter au moins deux proto-personas distincts (âge, profession, situation géographique, problèmes, etc.). |
-| Flux d'utilisation | Le flux d'utilisation doit présenter l'ensemble des chemins de l'application et inclure le chemin idéal. |
-| Croquis | Un ensemble d'au moins trois croquis explorant au moins deux éléments d'interactions/interfaces. |
-| Prototype fil de fer | Des prototypes de type fil de fer pour l'ensemble des écrans/fenêtres associés au chemin idéal du flux d'utilisation. |
-
-## Présentation du concept
-
-| Critères | Informations supplémentaires | |
-| -------- | ---------------------------- | ----- |
-| Nom de l'application ou du projet | 
-| Concept général | Une courte présentation, l'objectif principale de l'application, une éventuelle description des problèmes résolus par l'application, son caractère innovant (valeur ajoutée) |
-| Caractéristiques principales (fonctionnalités) | Liste des fonctionnalités clés de l'applicaiton (authentification, notifications, intégrations de services, utilisation de capteurs, etc.) |
-| Existant, concurrence, compétition | Quelles autres applications/concepts/techniques similaires existent déjà sur le marché ? Il faut en présenter au moins trois et ne pas se limiter nécessairement aux applications mobiles. |
-| Public cible | Qui sont les personnes utilisatrices visées ? Il faut présenter au moins deux proto-personas distincts (âge, profession, situation géographique, problèmes, etc.). |
+| Existant, concurrence, compétition | * Blackbox : jeux de puzzle sur iOS. L'objectif de chaque niveau est d'"allumer des lumières" en utilisant différentes fonctionnalités des appareils Apple sans toucher l'écran.
+* Button : 
+* There is no game :  |
+| Public cible | Un peu tout le monde, personnes souhaitant résoudre des casse-têtes (voir personas) |
 | Flux d'utilisation | Le flux d'utilisation doit présenter l'ensemble des chemins de l'application et inclure le chemin idéal. |
 | Croquis | Un ensemble d'au moins trois croquis explorant au moins deux éléments d'interactions/interfaces. |
 | Prototype fil de fer | Des prototypes de type fil de fer pour l'ensemble des écrans/fenêtres associés au chemin idéal du flux d'utilisation. |
