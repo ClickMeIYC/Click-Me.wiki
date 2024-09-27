@@ -17,9 +17,9 @@
 | Nom de l'application ou du projet | 
 | Concept général | Une courte présentation, l'objectif principale de l'application, une éventuelle description des problèmes résolus par l'application, son caractère innovant (valeur ajoutée) |
 | Caractéristiques principales (fonctionnalités) | Liste des fonctionnalités clés de l'applicaiton (authentification, notifications, intégrations de services, utilisation de capteurs, etc.) |
-| Existant, concurrence, compétition | * Blackbox : jeux de puzzle sur iOS. L'objectif de chaque niveau est d'"allumer des lumières" en utilisant différentes fonctionnalités des appareils Apple sans toucher l'écran.
-* Button : 
-* There is no game :  |
+| Existant, concurrence, compétition | - Blackbox : jeux de puzzle sur iOS. L'objectif de chaque niveau est d'"allumer des lumières" en utilisant différentes fonctionnalités des appareils Apple sans toucher l'écran.
+- Button : 
+- There is no game :  |
 | Public cible | Un peu tout le monde, personnes souhaitant résoudre des casse-têtes (voir personas) |
 | Flux d'utilisation | Le flux d'utilisation doit présenter l'ensemble des chemins de l'application et inclure le chemin idéal. |
 | Croquis | Un ensemble d'au moins trois croquis explorant au moins deux éléments d'interactions/interfaces. |
