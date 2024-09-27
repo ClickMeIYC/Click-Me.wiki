@@ -22,3 +22,16 @@
 | Flux d'utilisation | Le flux d'utilisation doit présenter l'ensemble des chemins de l'application et inclure le chemin idéal. |
 | Croquis | Un ensemble d'au moins trois croquis explorant au moins deux éléments d'interactions/interfaces. |
 | Prototype fil de fer | Des prototypes de type fil de fer pour l'ensemble des écrans/fenêtres associés au chemin idéal du flux d'utilisation. |
+
+## Présentation du concept
+
+| Critères | Informations supplémentaires | |
+| -------- | ---------------------------- | ----- |
+| Nom de l'application ou du projet | 
+| Concept général | Une courte présentation, l'objectif principale de l'application, une éventuelle description des problèmes résolus par l'application, son caractère innovant (valeur ajoutée) |
+| Caractéristiques principales (fonctionnalités) | Liste des fonctionnalités clés de l'applicaiton (authentification, notifications, intégrations de services, utilisation de capteurs, etc.) |
+| Existant, concurrence, compétition | Quelles autres applications/concepts/techniques similaires existent déjà sur le marché ? Il faut en présenter au moins trois et ne pas se limiter nécessairement aux applications mobiles. |
+| Public cible | Qui sont les personnes utilisatrices visées ? Il faut présenter au moins deux proto-personas distincts (âge, profession, situation géographique, problèmes, etc.). |
+| Flux d'utilisation | Le flux d'utilisation doit présenter l'ensemble des chemins de l'application et inclure le chemin idéal. |
+| Croquis | Un ensemble d'au moins trois croquis explorant au moins deux éléments d'interactions/interfaces. |
+| Prototype fil de fer | Des prototypes de type fil de fer pour l'ensemble des écrans/fenêtres associés au chemin idéal du flux d'utilisation. |
