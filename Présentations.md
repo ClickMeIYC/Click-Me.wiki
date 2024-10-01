@@ -20,5 +20,5 @@
 | Existant, concurrence, compétition | - Blackbox : jeux de puzzle sur iOS. L'objectif de chaque niveau est d'"allumer des lumières" en utilisant différentes fonctionnalités des appareils Apple sans toucher l'écran.<br>-Button : L'objectif est de cliquer sur le bouton mais cela n'est pas si facile (le bouton peut être caché et il faut le trouver sur l'écran, il faut rester appuyer dessus, ...) <br>- There is no game :  |
 | Public cible | Un peu tout le monde, personnes souhaitant résoudre des casse-têtes (voir personas) |
 | Flux d'utilisation | Voir Flux d'utilisation |
-| Croquis | Voir Croquis |
-| Prototype fil de fer | Voir Prototype fil de fer |
+| Croquis | [lien vers nos croquis](https://drive.google.com/file/d/1tDlBAgWRV1kOKmS-Qixy2lfFme8jgrDz/view?usp=drive_link) |
+| Prototype fil de fer | [fil de fer (indice + réglages)](https://drive.google.com/file/d/1gGm4ASW1aw02ADr20_zCTvjjt5EeHM2v/view?usp=drive_link)<br> [fil de fer (menu + niveau 1)](https://drive.google.com/file/d/1G2wvzYZgSLEvjfRMfzJ2KFr1-PNiA3AU/view?usp=drive_link) |
