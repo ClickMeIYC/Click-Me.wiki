@@ -14,11 +14,11 @@
 
 | Critères | Informations supplémentaires | |
 | -------- | ---------------------------- | ----- |
-| Nom de l'application ou du projet | 
-| Concept général | Une courte présentation, l'objectif principale de l'application, une éventuelle description des problèmes résolus par l'application, son caractère innovant (valeur ajoutée) |
-| Caractéristiques principales (fonctionnalités) | Liste des fonctionnalités clés de l'applicaiton (authentification, notifications, intégrations de services, utilisation de capteurs, etc.) |
-| Existant, concurrence, compétition | - Blackbox : jeux de puzzle sur iOS. L'objectif de chaque niveau est d'"allumer des lumières" en utilisant différentes fonctionnalités des appareils Apple sans toucher l'écran.<br>-Button : <br>- There is no game :  |
+| Nom de l'application ou du projet | Click Me (if you can)
+| Concept général | Click Me (if you can) est un jeu de puzzles et de casse-têtes. L'objectif de chacune niveau est de cliqué sur le bouton. Cependant, cela n'est pas si facile car, pour le trouver, vous devrez user de ruses en utilisant les diverses fonctionnalités et les divers capteurs de votre appareil pour le révéler. |
+| Caractéristiques principales (fonctionnalités) | intégration d'indices sur demande du joueur (avec différents niveau d'indices), utilisation de différents capteurs (microphone, géolocalisation, ...) et fonctionnalités (luminosité, son, ...) |
+| Existant, concurrence, compétition | - Blackbox : jeux de puzzle sur iOS. L'objectif de chaque niveau est d'"allumer des lumières" en utilisant différentes fonctionnalités des appareils Apple sans toucher l'écran.<br>-Button : L'objectif est de cliquer sur le bouton mais cela n'est pas si facile (le bouton peut être caché et il faut le trouver sur l'écran, il faut rester appuyer dessus, ...) <br>- There is no game :  |
 | Public cible | Un peu tout le monde, personnes souhaitant résoudre des casse-têtes (voir personas) |
-| Flux d'utilisation | Le flux d'utilisation doit présenter l'ensemble des chemins de l'application et inclure le chemin idéal. |
-| Croquis | Un ensemble d'au moins trois croquis explorant au moins deux éléments d'interactions/interfaces. |
-| Prototype fil de fer | Des prototypes de type fil de fer pour l'ensemble des écrans/fenêtres associés au chemin idéal du flux d'utilisation. |
+| Flux d'utilisation | Voir Flux d'utilisation |
+| Croquis | Voir Croquis |
+| Prototype fil de fer | Voir Prototype fil de fer |
