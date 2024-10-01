@@ -36,15 +36,16 @@ Comportement :
 - Peut arrêter un jeu s’il est trop difficile
 - Est frustrée si il n’arrive pas à résoudre un problème
 
+**Flux d'utilisation de Pascal :** [lien vers le flux d'utilisation de Pascal](https://drive.google.com/file/d/1Psz8nTw8_6Yw0XbXJKkg3PGJYN-e0R8j/view?usp=drive_link)
 ### Persona 2
 
 Informations personnelles et démographiques
-- Nom : Roméo Louati
+- Nom : Chloé Durand
 - Age : 22 ans
 - Localisation : France, Paris
-- Diplôme : ingénieur en informatique
-- Job : étudiant
-- Famille : Vit avec ses parents
+- Diplôme : ingénieure en informatique
+- Job : étudiante
+- Famille : Vit avec ses parents, célibataire
 
 Objectifs :
 - Tester ses compétences en résolution de problème
@@ -59,11 +60,12 @@ Frustration :
 - Enigmes impossibles à résoudre
 
 Comportement :
-- Très concentré
+- Très concentrée
 - Se place dans un lieu calme avec un casque pour s’isoler
 - Parfois réfléchir sur du papier pour sortir un peu du jeu et avoir une vue plus globale
 - Si la récompense est nulle, quitte le jeu
 
+**Flux d'utilisation de Chloé :** [lien vers le flux d'utilisation de Chloé](https://drive.google.com/file/d/1sETog0-DdCQ2J8D6Qs8GD4votvdTI02W/view?usp=drive_link)
 
 ## Diagramme de flux d'utilisation
 
@@ -86,3 +88,13 @@ R ==> D
 D ==>|Oui| M
 D -->|Non| P
 ```
+
+
+## Croquis
+
+[lien vers nos croquis](https://drive.google.com/file/d/1tDlBAgWRV1kOKmS-Qixy2lfFme8jgrDz/view?usp=drive_link)
+
+## Prototype fil de fer
+
+-[lien vers notre prototype fil de fer (indices + réglages)](https://drive.google.com/file/d/1gGm4ASW1aw02ADr20_zCTvjjt5EeHM2v/view?usp=drive_link)
+-[lien vers notre prototype fil de fer (menu + niveau 1)](https://drive.google.com/file/d/1G2wvzYZgSLEvjfRMfzJ2KFr1-PNiA3AU/view?usp=drive_link)
