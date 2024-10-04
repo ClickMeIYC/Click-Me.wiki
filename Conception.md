@@ -78,5 +78,5 @@ Comportement :
 
 ## Prototype fil de fer
 
--[lien vers notre prototype fil de fer (indices + réglages)](https://drive.google.com/file/d/1gGm4ASW1aw02ADr20_zCTvjjt5EeHM2v/view?usp=drive_link)<br>
--[lien vers notre prototype fil de fer (menu + niveau 1)](https://drive.google.com/file/d/1G2wvzYZgSLEvjfRMfzJ2KFr1-PNiA3AU/view?usp=drive_link)
+- [lien vers notre prototype fil de fer (indices + réglages)](https://drive.google.com/file/d/1gGm4ASW1aw02ADr20_zCTvjjt5EeHM2v/view?usp=drive_link)<br>
+- [lien vers notre prototype fil de fer (menu + niveau 1)](https://drive.google.com/file/d/1G2wvzYZgSLEvjfRMfzJ2KFr1-PNiA3AU/view?usp=drive_link)
