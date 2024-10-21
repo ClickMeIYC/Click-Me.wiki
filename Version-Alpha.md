@@ -8,7 +8,7 @@
 
 ## Appareil de test
 
-| Type | Produit | Version Système | Taille écran (pouces) | Ratio de l'écran |
+| Type | Produit | Version du système | Taille de l'écran (pouces) | Ratio de l'écran |
 | ---- | ------- | --------------- | --------------------- | ---------------- |
 | Appareil Physique | Samsung Galaxy S21 5G | 14 | 6.2 | 20:9 |
 
