@@ -10,7 +10,7 @@ Réalisables :
 * Deux boutons (utiliser les deux doigts)
 * Écran noir jusqu'à ce qu'on allume la lampe torche du tel pour voir le bouton
 * Tourner le téléphone pour faire apparaître le bouton
-* capture d’écran (en gros sur les coins y’a des angles qui font penser à l’appareil photo)
+* capture d’écran (en gros sur les coins y a des angles qui font penser à l’appareil photo)
 * faire un truc où il faut souffler pour atteindre le bouton
 * menus déroulants infinis
 * Bouton caché dans les indices
