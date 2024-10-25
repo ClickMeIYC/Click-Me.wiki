@@ -3,20 +3,16 @@
 ## En cours 
 
 1. Bouton au milieu du niveau 1
-2. 
-
-Réalisables : 
-
-* Deux boutons (utiliser les deux doigts)
-* Écran noir jusqu'à ce qu'on allume la lampe torche du tel pour voir le bouton
-* Tourner le téléphone pour faire apparaître le bouton
-* capture d’écran (en gros sur les coins y a des angles qui font penser à l’appareil photo)
-* faire un truc où il faut souffler pour atteindre le bouton
-* menus déroulants infinis
-* Bouton caché dans les indices
-* brancher le téléphone
-* Appui long sur un bouton
-* Dark/light mode
+2. Appui long sur un bouton
+3. Deux boutons (utiliser les deux doigts)
+4. Tourner le téléphone pour faire apparaître le bouton
+5. Capture d’écran (en gros sur les coins y a des angles qui font penser à l’appareil photo)
+6. Écran noir jusqu'à ce qu'on allume la lampe torche du tel pour voir le bouton
+7. Brancher le téléphone
+8. Souffler pour atteindre le bouton
+9. Menus déroulants infinis
+10. Bouton caché dans les indices
+11. Dark/light
 
 ## Pour plus tard
 
