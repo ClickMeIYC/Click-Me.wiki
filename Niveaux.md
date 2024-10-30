@@ -13,6 +13,7 @@
 9. Menus déroulants infinis
 10. Bouton caché dans les indices
 11. Dark/light
+12. Mode avion
 
 ## Pour plus tard
 
