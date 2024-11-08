@@ -14,10 +14,9 @@
 10. Bouton caché dans les indices
 11. Dark/light
 12. Mode avion
+13. Labyrinthe où le joueur se déplace en bougeant avec le GPS
+14. Bouton qui bouge quand on veut le cliquer et il faut agiter le téléphone pour l'arrêter
 
 ## Pour plus tard
 
-* labyrinthe -> pour se déplacer il faut bouger avec le tel (utilisation du GPS)
-* le joueur doit aller dans un endroit précis pour continuer (supermarché, macdo...)
-* bouton qui bouge quand on veut le cliquer et il faut agiter le téléphone pour l'arrêter (ex : il "s'assomme contre un bord et tombe dans un coin)
-* bouton qui apparaît uniquement en AR en  la caméra
+* bouton qui apparaît uniquement en AR en la caméra
