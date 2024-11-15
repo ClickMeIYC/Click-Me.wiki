@@ -59,4 +59,18 @@ Fonctionnalités :
 - Logo
 - Splashscreen
 
+# Scénario et questions
 
+## Scénario
+
+- Tester le maximum de niveaux en 8 minutes.
+- Tester, pour les utilisateurs que cela dérange, l'activation et la désactivation du son et de la musique.
+- Tester, pour les utilisateurs qui en ont besoin, l'accès aux indices.
+
+## Questions
+
+1. **Titres :** Les titres sont-ils trop aidants, ou à l'inverse bloquants ?
+2. **Indices :** Les indices aident-ils et sont-ils suffisamment progressifs quand il y en a plusieurs ?
+3. **Navigation :** La navigation dans l'application est-elle intuitive ?
+4. **Contexte :** Certains niveaux manquent-ils d'un contexte ou d'une aide visuelle pour aide à les compléter sans avoir recours aux indices. Exemple : Level Clearshot
+5. **Attentes :** Certains niveaux ont-ils surpassés vos attentes, ou vous ont-ils déçus ?
