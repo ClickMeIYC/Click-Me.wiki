@@ -17,6 +17,8 @@
 13. Labyrinthe où le joueur se déplace en bougeant avec le GPS
 14. Bouton qui bouge quand on veut le cliquer et il faut agiter le téléphone pour l'arrêter
 15. Changer la langue du téléphone
+16. Podomètre (se déplacer)
+17. Blackout (changer la lumière de l'environnement)
 
 ## Pour plus tard
 
