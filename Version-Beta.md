@@ -51,6 +51,9 @@ Niveaux :
 15. Changer la langue du téléphone
 16. Podomètre (se déplacer)
 17. Blackout (changer la lumière de l'environnement)
+18. Lost (2) : trouver le bouton dans un autre niveau (lost peut-être)
+19. éteindre l'appareil
+20. ne rien faire pendant 10s
 
 Fonctionnalités : 
 
