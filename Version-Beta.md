@@ -1,4 +1,4 @@
-# Version Alpha - Rapport d'avancement
+# Version Beta - Rapport d'avancement
 
 ## Changements par rapport à la présentation alpha
 
