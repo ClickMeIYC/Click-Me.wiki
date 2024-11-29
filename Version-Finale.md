@@ -9,10 +9,10 @@ Implémentation de 22 niveaux :
 1. Bouton au milieu du niveau
 2. Deux boutons (utiliser les deux doigts)
 3. Appui long sur un bouton
-4. Scroll pour trouver le bouton plus bas
-5. Tourner le téléphone pour faire apparaître le bouton
-6. Mode avion
-7. Plusieurs menus déroulants
+4. Tourner le téléphone pour faire apparaître le bouton
+5. Mode avion
+6. Plusieurs menus déroulants
+7. Scroll pour trouver le bouton plus bas
 8. Bouton caché dans les indices
 9. Écran noir jusqu'à ce qu'on allume la lampe torche du tel pour voir le bouton
 10. Brancher le téléphone
@@ -34,13 +34,20 @@ Fonctionnalités :
 - Commenter le code
 - Renommer tous les fichiers et toutes les fonctions de niveaux pour remplacer les noms numériques (ex : `Level_01.kt`) par des noms descriptifs (ex : `SimpleButton.kt`), dans un objectif de respecter les conventions de nommage et de faciliter l’ordonnancement.
 - Ré-ordonnancement des niveaux par difficulté
+- Dessiner un logo, et l'ajouter comme logo de l'application
+- Numérotation et espacement des niveaux dans la page d'accueil
+- Ajout de consignes de jeu dans la page d'accueil
+- Reformatage du *repository* pour ajouter un README et une licence au projet
+- Implémentation de retours haptiques
+- Résolution de bugs mineurs dans la couleur des indices, ou l'affichage des icons de paramètres
 
 ## Ce qu'il reste à faire
 
-Niveaux : 
+Idées de niveaux supplémentaires, qui seront ajoutés au gré de la motivation : 
 
-// TODO
+- Bouton caché dans les paramètres
+- Plusieurs "faux" boutons empilés sur un vrai bouton, qui sont à déplacer sur le côté 
 
 Fonctionnalités : 
 
-// TODO
+- Améliorer l'UI de l'application
