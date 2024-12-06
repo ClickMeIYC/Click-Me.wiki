@@ -52,3 +52,4 @@ Idées de niveaux supplémentaires, qui seront ajoutés au gré de la motivation
 Fonctionnalités : 
 
 - Améliorer l'UI de l'application
+- Améliorer le design des boutons et de la page d'accueil
