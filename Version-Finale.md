@@ -23,11 +23,12 @@ Implémentation de 22 niveaux :
 15. Screenshot
 16. Compteur de pas
 17. Bouton dans la page d'accueil
-18. Ascension par le souffle dans le micro
-19. Labyrinthe
-20. Blackout (changer la lumière de l'environnement)
-21. Éteindre le téléphone
-22. Ne rien faire pendant un temps donné 
+18. Labyrinthe
+19. Blackout (changer la lumière de l'environnement)
+20. Éteindre le téléphone
+21. Ne rien faire pendant un temps donné 
+
+Suppression du niveau où il faut soufflet dans le micro.
 
 Fonctionnalités : 
 
