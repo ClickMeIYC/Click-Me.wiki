@@ -53,3 +53,5 @@ Fonctionnalités :
 
 - Améliorer l'UI de l'application
 - Améliorer le design des boutons et de la page d'accueil
+
+Publier l'application !
