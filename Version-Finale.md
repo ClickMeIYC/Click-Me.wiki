@@ -28,7 +28,7 @@ Implémentation de 22 niveaux :
 20. Éteindre le téléphone
 21. Ne rien faire pendant un temps donné 
 
-Suppression du niveau où il faut soufflet dans le micro.
+Suppression du niveau où il faut souffler dans le micro.
 
 Fonctionnalités : 
 
